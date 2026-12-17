@@ -1,0 +1,34 @@
+{
+  "name": "@marketxmaker/tge-readiness",
+  "version": "1.0.0",
+  "description": "Pre-listing CEX readiness checklist and symmetric bid/ask order-ladder planner for token teams.",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "bin": {
+    "mxm-tge-readiness": "./dist/src/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "demo": "npm run build && node dist/src/cli.js --mid 0.10 --spread 0.30 --band 2 --levels 6 --budget 10000"
+  },
+  "keywords": [
+    "crypto",
+    "tge",
+    "cex-listing",
+    "orderbook",
+    "liquidity-planning",
+    "token-launch"
+  ],
+  "author": "MXM — Market X Maker <marketxmaker.contact@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
